@@ -100,8 +100,8 @@ Not on its own. The 10+ LPA slab has the *highest* attrition rate (19.8%), while
 **Does job satisfaction matter?**
 Strongly. Employees with the lowest job satisfaction rating (1) leave at 23.0%, compared with 11.2% for those with the highest rating (4), roughly half the rate.
 
-**Is there a gender difference?**
-A small one: 146 male employees left (17.2% of male employees) versus 85 female employees (15.0%), so men make up about 63% of leavers.
+**What does the workforce look like by gender?**
+The workforce is about 60% male (850 employees, 59.99%) and 40% female (567 employees, 40.01%).
 
 ## Dashboard
 ![Dashboard Preview](images/dashboard_screenshot.png)
